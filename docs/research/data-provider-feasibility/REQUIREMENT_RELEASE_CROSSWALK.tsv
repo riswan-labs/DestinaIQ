@@ -1,0 +1,81 @@
+fr_id	title	authoritative_release	dataset_ids	launch_capabilities
+FR-001	Search destinations	V1.0	DS01	L01
+FR-002	Resolve aliases and ambiguous names	V1.0	DS01	L01
+FR-003	Structured destination profiles	V1.0	DS01 DS03 DS10	L02 L04
+FR-004	Monthly climate statistics	V1.0	DS02	L03
+FR-005	Peak, shoulder and low seasons	V1.0	DS02 DS04	L05
+FR-006	Personalized travel windows	V1.0	DS02 DS03 DS04 DS15	L06
+FR-007	Relevant news and events	V1.0	DS06	L09
+FR-008	Multi-government advisories	V1.0	DS05	L08
+FR-009	Contextual crime statistics	V1.3	DS05	None directly linked
+FR-010	Safety and scam guidance	V1.3	DS05 DS12	None directly linked
+FR-011	Attractions and experiences	V1.0	DS07	L10
+FR-012	Airport gateways	V1.0	DS08	L11
+FR-013	Transport connections	V1.0	DS08 DS09	L11
+FR-014	Destination comparisons	V1.0	DS01 DS02 DS04 DS14	L07
+FR-015	Saved destinations and dates	V1.0	DS15 DS17	L13
+FR-016	Personalized itineraries	V1.0	DS07 DS09 DS15 DS16	L15
+FR-017	Packing checklists	V1.1	DS02 DS03 DS11 DS15	None directly linked
+FR-018	Nationality-specific entry guidance	V1.1	DS11	None directly linked
+FR-019	Budget estimates	V1.1	DS10 DS14	None directly linked
+FR-020	Relevant notifications	V1.0	DS03 DS05 DS06 DS17	L14
+FR-021	Weekly briefings	V1.0	DS03 DS06 DS16 DS17	L14
+FR-022	Natural-language questions	V1.1	DS16	None directly linked
+FR-023	Sources and timestamps	V1.0	DS05 DS06 DS18	L02
+FR-024	Stale/conflicting information detection	V1.0	DS03 DS05 DS06 DS16 DS18	L02
+FR-025	Offline trip summaries	V1.1	DS11 DS15	None directly linked
+FR-026	Accuracy reporting	V1.0	DS18	None directly linked
+FR-027	Adaptive itineraries	V1.2	DS07 DS09 DS15 DS16	None directly linked
+FR-028	Administrative review	V1.0	DS18	None directly linked
+FR-029	Data export and deletion	V1.0	DS15 DS17 DS18	None directly linked
+FR-030	Multilingual and multicurrency support	V1.1	DS01 DS10 DS14	None directly linked
+FR-031	Interactive seasonal atlas	V1.1	DS01 DS02 DS04	None directly linked
+FR-032	Month-based discovery	V1.1	DS01 DS02 DS04	None directly linked
+FR-033	AQI and environmental intelligence	V1.1	DS13	None directly linked
+FR-034	Explainable suitability ranking	V1.1	DS02 DS04	None directly linked
+FR-035	Activity-specific seasonal intelligence	V1.1	DS02 DS04 DS07 DS13	None directly linked
+FR-036	Geospatial incident mapping	V1.3	DS01 DS05 DS06 DS13	None directly linked
+FR-037	Government advisory comparisons	V1.3	DS05	None directly linked
+FR-038	Historical intelligence	V1.3	DS02 DS04 DS05 DS06 DS13 DS16	None directly linked
+FR-039	Dynamic briefing cadence	V1.2	DS06 DS15 DS17	None directly linked
+FR-040	Trip-relevant event correlation	V1.0	DS03 DS05 DS06 DS08 DS13 DS15	L14
+FR-041	Quiet hours and notification controls	V1.0	DS15 DS17	L14
+FR-042	Practical local living intelligence	V1.0	DS09 DS10 DS12	L12
+FR-043	Neighborhood intelligence	V1.3	DS01 DS05	None directly linked
+FR-044	Know Your Stay accommodation assessment	V1.3	DS01 DS05	None directly linked
+FR-045	Reservation confirmation import	V1.2	DS08 DS11 DS15	None directly linked
+FR-046	Flight status and gate tracking	V1.2	DS08	None directly linked
+FR-047	Travel Digital Twin	V1.2	DS03 DS06 DS08 DS15 DS16	None directly linked
+FR-048	Destination What-If Simulator	V1.1	DS02 DS04 DS11 DS13 DS14 DS15	None directly linked
+FR-049	Travel Readiness Center	V1.1	DS03 DS05 DS10 DS11 DS12 DS15 DS16	None directly linked
+FR-050	Constraint-based itinerary optimization	V1.2	DS09 DS15 DS16	None directly linked
+FR-051	Verified creator contributions	V2.0	DS07 DS18	None directly linked
+FR-052	Location-linked videos	V2.0	DS07 DS18	None directly linked
+FR-053	Traveler-reported expenses	V2.0	DS07 DS14	None directly linked
+FR-054	Community scam/disruption reports	V1.3	DS05 DS06 DS18	None directly linked
+FR-055	Personal traveler profiles	V1.1	DS11 DS15	None directly linked
+FR-056	Printable intelligence reports	V1.1	DS10 DS15 DS16	None directly linked
+FR-057	Verified provider marketplace	V2.0	DS07 DS14 DS18	None directly linked
+FR-058	Credential verification	V2.0	DS18	None directly linked
+FR-059	Confirmed-trip reviews	V2.0	DS07 DS18	None directly linked
+FR-060	Transparent total pricing	V2.0	DS07 DS14	None directly linked
+FR-061	Travel Circle and shared itineraries	V2.0	DS17	None directly linked
+FR-062	Voluntary safety check-ins	V2.0	DS17	None directly linked
+FR-063	Insurance partner integration	V2.0	DS12 DS14 DS18	None directly linked
+FR-064	Telemedicine and assistance partners	V2.0	DS12 DS18	None directly linked
+FR-065	Creator monetization	V2.0	DS07 DS14 DS18	None directly linked
+FR-066	Enterprise intelligence APIs	V2.0	DS01 DS18	None directly linked
+FR-067	Encrypted document vault	V3.0	DS17	None directly linked
+FR-068	Revocable identity document sharing	V3.0	DS17	None directly linked
+FR-069	Document access audit	V3.0	DS17	None directly linked
+FR-070	Community groups	V3.0	DS17	None directly linked
+FR-071	Private messaging	V3.0	DS17	None directly linked
+FR-072	Traveler meetups	V3.0	DS17	None directly linked
+FR-073	Predictive travel analytics	V3.0	DS02 DS04 DS06 DS13 DS16	None directly linked
+FR-074	Partner-operated rebooking assistance	V3.0	DS08 DS15	None directly linked
+FR-075	Parking discovery	V1.3	DS09	None directly linked
+FR-076	Prices, hours and restrictions	V1.3	DS09	None directly linked
+FR-077	Airport parking and transfers	V1.3	DS08 DS09	None directly linked
+FR-078	Accessible parking and EV charging	V1.3	DS09	None directly linked
+FR-079	Parking-aware driving itineraries	V1.3	DS09 DS15	None directly linked
+FR-080	Live parking availability	V1.3	DS09	None directly linked

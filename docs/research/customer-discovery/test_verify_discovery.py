@@ -110,7 +110,7 @@ class DiscoveryVerificationTests(unittest.TestCase):
         self.reject("Unauthorized CP-0.3 acceptance")
 
     def test_unauthorized_checkpoint_transition(self):
-        self.edit("../../engineering/PROGRESS.md", "Current checkpoint status — Accepted", "Current checkpoint status — Not Started")
+        self.edit("../../engineering/PROGRESS.md", "CP-0.3 status — Accepted", "CP-0.3 status — Not Started")
         self.reject("Unauthorized CP-0.3 transition")
 
     def test_owner_authorization_required(self):

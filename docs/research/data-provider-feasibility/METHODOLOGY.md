@@ -1,0 +1,9 @@
+# Provider evaluation method
+
+For each dataset, match the authoritative FR, NFR, release and launch capability first. Record scope and geography, spatial and temporal grain, history, cadence, completeness, documentation/version, authentication, quota, freshness, reliability, operational complexity, privacy, lock-in and fallback. Evaluate individual fields rather than assuming provider-level permission.
+
+Use the register's evidence classes: official technical or publisher reference, official licensing documentation, public response verified, dataset inspected and public access restricted. Vendor documentation identifies advertised capability. Untested properties and unanswered questions remain Unknown. A direct observation establishes access and sampled shape only. Commercial eligibility is evaluated separately across internal processing, raw/cache/normalized retention, derivation, display, redistribution, attribution, AI processing and training, geography, quotas and termination. A missing clause leaves the affected use blocked pending clarification.
+
+Triage by launch dependency and consequence of error. Prefer independent publisher evidence, precise scope and valid dates. Compare provider measurements only at matching temporal grain, spatial precision and units. Candidate preference requires field coverage, source evidence, entitlement, operational fit and cost; missing evidence lowers confidence or blocks the use. Assign conditional when a viable path is identified with open checks and partial where a material portion of scope is unsupported. Use a single bounded request for each declared point and record the outcome. Runtime samples measure this connection only, never SLA.
+
+Use technical, rights, quality and cost gates independently. A source with a public endpoint or a free tier can still fail the commercial gate. No production selection or agreement is authorized.

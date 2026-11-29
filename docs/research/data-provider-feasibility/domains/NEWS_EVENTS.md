@@ -1,0 +1,5 @@
+# News, events and notices
+
+Use official notices and hazard feeds (GDACS and USGS candidates) first. GDELT can discover articles; News API represents a priced option with a separate publisher rights problem. Evaluate publisher RSS individually for display, headline/snippet, storage, AI summarization and link terms. Favor metadata first: source identity, canonical URL, language, publisher/observed time, event time, place and correction state. No publisher text or media retention from discovery rights alone. Attach uncertain place matches to explicit candidates and separate syndicated copies from independent corroboration. Use corrective event revisions and tombstones, invalidate shared briefs after retraction, and link to originals.
+
+Sample local language and issuer timeliness later. Feed availability is not proof of event completeness. One rights-approved destination brief can serve many travelers. Layer private relevance and delivery over the shared event without sending trip data to feeds. Preserve observation/source time and separate editorial explanation from raw text.

@@ -1,0 +1,5 @@
+# Tourism seasonality and activity windows
+
+Consider UN Tourism and primary statistical series from Japan, Singapore, Maldives and French Polynesia for the demand signal. Keep arrivals, occupancy, rates, venue closures, holidays, event dates, conservation windows and climate conditions separate. A count needs geography, month, numerator/denominator, series vintage and revision policy. Treat missing observations and COVID or definition breaks explicitly. National arrivals do not support neighborhood, island or venue demand profiles.
+
+Candidate method: compare monthly shares within each consistent series over at least three complete comparable annual cycles, report dispersion and list the underlying series. Use local occupancy or permitted schedule evidence to corroborate, and map contradictory periods to uncertainty. Climate/activities retain separate transparent constraints with links to park, marine operator or event issuer. Publish Unknown when evidence is insufficient to define peak, shoulder or low season. Seasonal pricing is patchy and any displayed estimate needs a dated range and reuse permission.

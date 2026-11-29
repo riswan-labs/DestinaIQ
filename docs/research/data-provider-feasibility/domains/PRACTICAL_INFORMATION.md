@@ -1,0 +1,5 @@
+# Practical, entry and health information
+
+Use national government, tourism, foreign ministry, central bank and operator sources field by field for currency, language, plugs/voltage, mobile/connectivity, customs, holidays, transit apps, payment practices, emergency contacts and health links. Track source owner, jurisdiction, validity and change review. General guidance can show distinct local variations and link to issuing authorities. Never imply verified connectivity or universal payment acceptance from a national fact.
+
+At launch keep immigration and medical context general. Entry results can vary by citizenship, travel document type/expiry, residency, transit airport and airside rules, itinerary, purpose, duration and effective date. IATA Timatic is an agreement-dependent candidate and official immigration authorities are first-party references. CDC, WHO and local ministries have different audiences. High-risk information needs narrow jurisdiction, checked effective date, authority and recheck; avoid personal determinations or transmitting personal documents.

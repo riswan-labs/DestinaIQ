@@ -1,0 +1,31 @@
+parameter	value	unit	basis
+days	30	days/month	Synthetic calendar
+weeks	4.33	weeks/month	Synthetic calendar
+searches	8	per MAU/month	Hypothesis
+views	15	per MAU/month	Hypothesis
+compares	2	per MAU/month	Hypothesis
+saved_trips	0.5	per MAU/month	Hypothesis
+forecast_refresh	4	per destination/day	Hypothesis
+news_refresh	24	per destination/day	Hypothesis
+advisory_refresh	4	per destination/day	Hypothesis; urgent issuer-specific checks separate
+poi_lookups	2	per MAU/month	Hypothesis
+alerts	0.5	per monitored trip/month	Hypothesis
+summary_reuse	0.85	fraction of personalized explanations replaced by shared brief	Hypothesis
+text_input	2000	tokens/request	Hypothesis
+text_output	500	tokens/request	Hypothesis
+brief_input	3500	tokens/brief	Hypothesis
+brief_output	600	tokens/brief	Hypothesis
+embed_tokens	120000	tokens/destination/month	Hypothesis
+eval_tokens	100000	tokens/month each direction	Hypothesis
+fixed_infra	125	USD/month	Synthetic cloud-neutral compute/database/cache/queue/log/backup/secrets reserve
+per_destination_infra	0.24	USD/destination/month	Synthetic workload allocation
+per_mau_infra	0.018	USD/MAU/month	Synthetic compute/storage/network allocation
+delivery	0.001	USD/email or notification	Synthetic allowance
+support	0.04	USD/MAU/month	Synthetic allowance
+payment_pct	0.03	fraction of revenue	Synthetic processor allowance
+payment_fixed	0.30	USD/charge	Synthetic processor allowance
+page_kb	120	decimal kB/view	Hypothesis, delivery before CDN
+payload_kb	20	decimal kB/shared refresh	Hypothesis, before compression
+future_flights	2	legs/monitored trip	Separate post-launch example
+future_polls	24	polls/leg	Separate post-launch example
+global_proxy	10000	supported destinations	Illustrative proxy only

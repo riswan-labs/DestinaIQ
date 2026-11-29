@@ -94,7 +94,7 @@ Phases group engineering work by domain. Explicit dependencies determine executi
 - Acceptance criteria — Record each shortlisted source's license, freshness, redistribution rights, rate limits and 1k/10k/100k usage costs.
 - Target product release — V1.0.
 - Exit gate — Record passing checkpoint evidence and obtain owner acceptance before dependent work.
-- Implementation status — Not Started.
+- Implementation status — In Progress.
 - FR primary — None directly assigned.
 - FR support — None directly assigned.
 - FR verification — None directly assigned.

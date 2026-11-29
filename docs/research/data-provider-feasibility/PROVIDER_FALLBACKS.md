@@ -1,0 +1,12 @@
+# Provider fallback and failure behavior
+
+| Domain | Primary → secondary → authoritative fallback | Degraded behavior and proposed freshness |
+| --- | --- | --- |
+| Geography | GeoNames/Wikidata → OSM-separated → locality authority | Hold last permitted snapshot; flag unresolved identity, review changed boundary. Monthly or edition. |
+| Climate/forecast | ERA5/Open-Meteo → approved weather API → national issuer | Comparable normals can persist with vintage. Forecasts recheck at cycle or ≤6h candidate and stop at expiry. Omit stale forecasts and unsupported coastal detail. |
+| Tourism/POI | Primary statistic or venue → alternative independent licensed dataset → publisher | Publish age and compare scope. Recheck monthly releases and weekly volatile venue facts. Missing prices, hours and accessibility remain unknown. |
+| Advisories/news | FCDO, US State and official issuer notifications → alternative government or primary hazard agency → manual issuer link | Honor source validity. Proposed frequent conditional checks on critical feeds. Suppress expired current claims and show link with failure status. Preserve conflicts and require human review before escalation. |
+| Airports/ground/practical | Official operators and eligible static data → alternate agency → operator link | Retain approved static snapshot. Do not route on expired schedules. Review local changes and display timestamp and affected scope. |
+| Inference | Rights-approved model → separately approved equivalent model → deterministic template | Reject malformed or uncited output, preserve source links. No failover with private inputs until equivalently approved. |
+
+Use backoff and jitter honoring Retry-After, separate per-provider quota from transient failures, cap retry count and reopen a half-open circuit only after a health check. A 401/403, publisher takedown or rights change stops processing until review. Quarantine schema and semantic drift, retain corrections and invalidate derived summaries, then replay only authorized fields. Monitor last success, freshness, quota burn, latency, missing fields, disagreement, and fallback/unknown frequency. Assign human escalation for safety and access changes. Pricing increases trigger spend caps and owner review. API retirement or provider discontinuation triggers export/termination constraints, data deletion where required, and a coverage downgrade until fallback proves equivalent.

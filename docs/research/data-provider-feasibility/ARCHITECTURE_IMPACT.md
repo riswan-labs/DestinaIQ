@@ -1,0 +1,7 @@
+# Architecture implications
+
+Preserve canonical place identity independently from provider keys. Version names, geographic scope, source assertions, observation and effective time. Conflict is a stored relationship between assertions rather than a destructive merge. Keep raw source data, normalized source records, canonical destination facts, derived intelligence, AI-generated explanations and private traveler records as separately governed data products.
+
+Source adapter contracts carry schema version, precision, units, payload class, license/version, allowed operations, attribution and free/paid entitlement. Keep restricted raw/response storage provider-scoped or ephemeral where required. Keep tenant identifiers out of shared indexes, caches and destination/event content. Propagate takedowns through search projections, embeddings and historical briefs. Model calls use an allow-list of legally eligible source fields and avoid trip-linked source queries. Deterministic policies govern alerts, operation availability and applied costs.
+
+The working design can use shared refresh and dated projections without committing to cloud, database, orchestration or model. CP-0.5 receives workload and service tradeoffs, CP-0.7 receives budget/readiness and ingestion operating assumptions, and CP-0.8 receives retention, privacy and high-impact rights controls. See [roadmap](../../engineering/ROADMAP.md), [decisions](../../governance/DECISION_REGISTER.md) and [risks](../../governance/RISK_REGISTER.md).
