@@ -151,6 +151,14 @@ class BaselineVerificationTests(unittest.TestCase):
         file.write_text(head + checkpoint + after, encoding="utf-8")
         self.reject("Incorrect implementation status for CP-0.2")
 
+    def test_cp03_acceptance_requires_owner_approval(self):
+        self.edit(
+            "docs/engineering/PROGRESS.md",
+            "CP-0.3 acceptance — Approved by the project owner under D24.",
+            "CP-0.3 acceptance — Pending owner review.",
+        )
+        self.reject("Missing CP-0.3 owner approval")
+
     def test_cp02_acceptance_requires_owner_approval(self):
         self.edit(
             "docs/engineering/PROGRESS.md",

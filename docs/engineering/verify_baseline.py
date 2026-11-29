@@ -210,11 +210,18 @@ def check_roadmap():
         discovery_status = current_status
         research_status = field(progress, "CP-0.2 status")
         assert research_status == "Accepted", "CP-0.3 requires accepted CP-0.2"
-        assert discovery_status in {"In Progress", "Blocked", "Under Review"}, "CP-0.3 has no acceptance authorization"
-        if discovery_status == "Under Review":
+        assert discovery_status in {"In Progress", "Blocked", "Under Review", "Accepted"}, "Unauthorized CP-0.3 status"
+        if discovery_status in {"Under Review", "Accepted"}:
             assert field(progress, "CP-0.3 primary interviews") == "0."
             assert field(progress, "CP-0.3 primary survey responses") == "0."
+        if discovery_status == "Under Review":
             assert field(progress, "CP-0.3 acceptance") == "Pending owner review."
+        if discovery_status == "Accepted":
+            assert field(progress, "CP-0.3 acceptance") == "Approved by the project owner under D24.", "Missing CP-0.3 owner approval"
+            assert field(progress, "CP-0.3 acceptance date") == "2026-11-29."
+            assert field(progress, "CP-0.3 reviewed commit") == "ec0bf901c4d169978a349ffbae3ddcb152d9ff05."
+            assert field(progress, "CP-0.3 pull request") == "[PR #3](https://github.com/riswan-labs/DestinaIQ/pull/3)."
+            assert field(progress, "CP-0.3 merge authorization") == "Granted for PR #3 after required verification."
     assert research_status in {"In Progress", "Blocked", "Under Review", "Accepted"}, "CP-0.2 has no acceptance authorization"
     if research_status in {"Under Review", "Accepted"}:
         benchmark = ROOT / "docs/research/competitive-benchmark"
@@ -247,6 +254,8 @@ def check_roadmap():
         phase_status = f"1 {status}; 1 {research_status}; 7 Not Started" if phase == 0 else "Not Started"
         if phase == 0 and research_status == "Accepted":
             phase_status = "2 Accepted; 7 Not Started" if current == "CP-0.2" else f"2 Accepted; 1 {discovery_status}; 6 Not Started"
+        if phase == 0 and discovery_status == "Accepted":
+            phase_status = "3 Accepted; 6 Not Started"
         assert counts[str(phase)][1:] == [str(expected), phase_status], f"Progress tracker mismatch in Phase {phase}"
     for key, body in checkpoints.items():
         expected = {"CP-0.1": status, "CP-0.2": research_status, "CP-0.3": discovery_status}.get(key, "Not Started")
@@ -272,7 +281,7 @@ def check_traceability(source, launches):
     decision_sections = blocks(decisions, r"^## (D\d{2})$")
     expected_decisions = {"D19", "D20", "D21", "D22", "D23"}
     progress = read("docs/engineering/PROGRESS.md")
-    if field(progress, "Current checkpoint") == "CP-0.3" and field(progress, "Current checkpoint status") == "Under Review":
+    if field(progress, "Current checkpoint") == "CP-0.3" and field(progress, "Current checkpoint status") in {"Under Review", "Accepted"}:
         expected_decisions.add("D24")
         policy = decision_sections.get("D24", "")
         assert policy.lstrip().startswith("**Approved by the project owner.**"), "Missing CP-0.3 policy authorization"

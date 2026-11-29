@@ -11,6 +11,6 @@
 | Unvalidated demand | Customer demand, willingness to pay, product-market fit and competitive differentiation remain unvalidated. The findings are exploratory and statistically nonrepresentative. |
 | Outstanding primary work | Zero completed interviews and zero survey responses. The [follow-up register](PRIMARY_RESEARCH_FOLLOW_UP.md) retains the 20–30 interview objective and conditional 50–100 survey target. Actual primary evidence must reach the owner before public V1.0. |
 | Outstanding feasibility | CP-0.4 owns source coverage, geographic fit, freshness, licensing, provider and monitoring costs and infrastructure assumptions. CP-0.8 retains privacy and safety validation. |
-| Approved planning | D23 retains the 15 V1.0 capabilities. D24 authorizes bounded review and research-priority cohorts. D02 and D03 remain open, all seven [requirements proposals](REQUIREMENTS_IMPACT.md) await the owner, and CP-0.3 remains Under Review. |
+| Approved planning | D23 retains the 15 V1.0 capabilities. D24 authorizes bounded review and research-priority cohorts. D02 and D03 remain open, all seven [requirements proposals](REQUIREMENTS_IMPACT.md) await the owner, and the owner accepted CP-0.3 under D24. |
 
-CP-0.3 acceptance under D24 would record a bounded secondary research baseline. Primary customer validation remains outstanding. The original roadmap acceptance criteria are preserved. [D24](../../governance/DECISION_REGISTER.md#d24)
+CP-0.3 acceptance under D24 records a bounded secondary research baseline. Primary customer validation remains outstanding. The original roadmap acceptance criteria are preserved. [D24](../../governance/DECISION_REGISTER.md#d24)

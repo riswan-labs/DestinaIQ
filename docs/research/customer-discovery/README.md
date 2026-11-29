@@ -13,4 +13,4 @@ Use `python docs/research/customer-discovery/verify_discovery.py` to check the p
 
 ## Research closure
 
-The [market coverage register](MARKET_COVERAGE.md) accounts for all 20 candidates, and the [primary research follow-up](PRIMARY_RESEARCH_FOLLOW_UP.md) tracks the outstanding fieldwork and release gate. D24 authorizes a bounded secondary research baseline. CP-0.3 remains Under Review pending independent owner acceptance.
+The [market coverage register](MARKET_COVERAGE.md) accounts for all 20 candidates, and the [primary research follow-up](PRIMARY_RESEARCH_FOLLOW_UP.md) tracks the outstanding fieldwork and release gate. D24 authorizes a bounded secondary research baseline. The owner accepted CP-0.3 under D24 on 2026-11-29.

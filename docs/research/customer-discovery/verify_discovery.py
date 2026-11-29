@@ -163,13 +163,19 @@ def verify(root=ROOT):
     assert policy.startswith("**Approved by the project owner.**"), "Missing closure owner authorization"
     assert "D02 and D03 remain open." in policy and "D01–D18 and D22 remain **Open**." in register
     progress = read(docs / "engineering/PROGRESS.md")
-    assert "Current checkpoint status — Under Review" in progress, "Unauthorized CP-0.3 transition"
-    for field in (
-        "CP-0.3 primary interviews — 0.",
-        "CP-0.3 primary survey responses — 0.",
-        "CP-0.3 acceptance — Pending owner review.",
-    ):
-        assert field in progress, "Unverified primary activity or acceptance"
+    progress_lines = set(progress.splitlines())
+    status = re.findall(r"^- Current checkpoint status — (.+)$", progress, re.M)
+    assert status in (["Under Review"], ["Accepted"]), "Unauthorized CP-0.3 transition"
+    for field in ("CP-0.3 primary interviews — 0.", "CP-0.3 primary survey responses — 0."):
+        assert f"- {field}" in progress_lines, "Unverified primary activity or acceptance"
+    if status == ["Under Review"]:
+        assert "- CP-0.3 acceptance — Pending owner review." in progress_lines, "Unverified CP-0.3 review"
+    else:
+        assert {
+            "- CP-0.3 acceptance — Approved by the project owner under D24.",
+            "- CP-0.3 acceptance date — 2026-11-29.",
+            "- CP-0.3 reviewed commit — ec0bf901c4d169978a349ffbae3ddcb152d9ff05.",
+        } <= progress_lines, "Unauthorized CP-0.3 acceptance"
     primary = read(root / "PRIMARY_RESEARCH_FOLLOW_UP.md")
     assert all(label in primary for label in (
         "Completed primary interviews: 0. |", "Completed primary surveys: 0. |",

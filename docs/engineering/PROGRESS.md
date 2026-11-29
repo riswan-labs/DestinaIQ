@@ -2,7 +2,7 @@
 
 - Current phase — Phase 0, Product & Engineering Readiness
 - Current checkpoint — CP-0.3
-- Current checkpoint status — Under Review
+- Current checkpoint status — Accepted
 - CP-0.2 status — Accepted
 - CP-0.1 status — Accepted
 - Lifecycle — Not Started → In Progress → Under Review → Accepted. Blocked is available when progress cannot continue. Only the project owner can accept a checkpoint.
@@ -16,7 +16,7 @@
 - Reviewed commit — bef820bbf3484c90acf260b724600b23cfb2c7e1.
 - Decisions — D20 and D21 approved. D01–D18 and D22 remain open, including D17 for deferred scope.
 - Final owner acceptance and merge authorization — Granted for PR #1 after required verification.
-- Next authorized action — Await independent owner review and authorization for primary fieldwork or a bounded baseline. CP-0.4 has not started.
+- Next authorized action — Await the next assignment. Primary fieldwork requires separate owner authorization. CP-0.4 has not started.
 
 ## CP-0.2 owner acceptance
 
@@ -32,21 +32,30 @@ Under the [bounded research policy](../research/competitive-benchmark/METHODOLOG
 
 The owner accepted F01–F13 as planning dispositions. Specification or implementation authorization remains separate. D01 remains open for optional future competitive validation if a product decision requires it. The [follow-up register](../research/competitive-benchmark/FOLLOW_UP.md) assigns demand and customer value to CP-0.3, source feasibility and economics to CP-0.4, and privacy and safety to CP-0.8.
 
-## CP-0.3 secondary research and review entry
+## CP-0.3 owner acceptance
 
 - CP-0.3 primary interviews — 0.
 - CP-0.3 primary survey responses — 0.
-- CP-0.3 acceptance — Pending owner review.
+- CP-0.3 acceptance — Approved by the project owner under D24.
+- CP-0.3 acceptance date — 2026-11-29.
+- CP-0.3 reviewed commit — ec0bf901c4d169978a349ffbae3ddcb152d9ff05.
+- CP-0.3 pull request — [PR #3](https://github.com/riswan-labs/DestinaIQ/pull/3).
+- CP-0.3 merge authorization — Granted for PR #3 after required verification.
+- CP-0.3 verification — All three documentation verifiers passed. All 54 tests passed, including 21 engineering, 14 benchmark and 19 discovery tests. Verified 3,958 internal links and anchors, authoritative Design V3 and research evidence preservation, and unchanged requirements and release assignments. Git whitespace checks passed and the staged credential-pattern scan found no matches.
 
-[Customer discovery](../research/customer-discovery/README.md) records 69 source records, 60 public observations, 12 segments, 15 pains, 15 launch assessments and 20 market entries. The owner authorized [D24](../governance/DECISION_REGISTER.md#d24) for bounded secondary acceptance with incomplete scores and zero primary research. The original roadmap criterion remains preserved. CP-0.3 awaits independent owner acceptance. Customer demand and willingness to pay remain unvalidated. The [primary research register](../research/customer-discovery/PRIMARY_RESEARCH_FOLLOW_UP.md) assigns readiness to CP-0.9 and actual evidence and owner approval to Phase 6 before public V1.0. CP-0.4 retains data feasibility and CP-0.8 retains privacy and safety.
+The owner accepted the bounded secondary [customer discovery baseline](../research/customer-discovery/README.md) under [D24](../governance/DECISION_REGISTER.md#d24). The original roadmap criteria remain preserved. Coverage includes 69 research sources, 60 coded public observations, 12 segments, 15 pain points, nine jobs, six journey stages, 15 launch capability assessments and 20 candidate markets. Nineteen markets have at least one supported score, none are fully scored, and the United Arab Emirates remains wholly unscored. Acquisition and competitive opportunity remain unscored across all markets.
+
+The [planning cohorts](../research/customer-discovery/LAUNCH_MARKET_RECOMMENDATIONS.md) begin with Japan, Singapore and Maldives, with French Polynesia as a sparse-data stress test. Secondary candidates are Mauritius, Thailand, Indonesia, United Kingdom, Hawaii and Mexico. The other ten remain conditional. D03 remains open for production market selection. CP-0.4 retains data feasibility, licensing, freshness and operating costs. CP-0.8 retains privacy and safety.
+
+D02 remains open. The [primary research register](../research/customer-discovery/PRIMARY_RESEARCH_FOLLOW_UP.md) preserves the 20–30 interview objective and proposed 50–100 exploratory survey responses. CP-0.9 reviews readiness. Phase 6 requires actual primary evidence, and the owner must review it and explicitly approve any remaining limitations before public V1.0. Customer demand, willingness to pay, product-market fit, differentiation, pricing and feasibility remain unvalidated. Qualified TAM, SAM and SOM remain unknown.
 
 ## Checkpoint inventory
 
-The approved baseline contains 13 engineering phases and 166 checkpoints. Phases 0–6 contain 90 checkpoints; Phases 7–12 contain 76. The [roadmap](ROADMAP.md) contains individual dependencies, acceptance criteria and status. CP-0.1 is Accepted. CP-0.2 is Accepted. Two checkpoints are Accepted. CP-0.3 is Under Review. All checkpoints from CP-0.4 onward are Not Started.
+The approved baseline contains 13 engineering phases and 166 checkpoints. Phases 0–6 contain 90 checkpoints; Phases 7–12 contain 76. The [roadmap](ROADMAP.md) contains individual dependencies, acceptance criteria and status. CP-0.1 is Accepted. CP-0.2 is Accepted. CP-0.3 is Accepted. Three checkpoints are Accepted. All checkpoints from CP-0.4 onward are Not Started.
 
 | Phase | Count | Status |
 | --- | --- | --- |
-| 0 | 9 | 2 Accepted; 1 Under Review; 6 Not Started |
+| 0 | 9 | 3 Accepted; 6 Not Started |
 | 1 | 11 | Not Started |
 | 2 | 12 | Not Started |
 | 3 | 15 | Not Started |
