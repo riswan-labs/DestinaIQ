@@ -1,0 +1,13 @@
+price_id	provider_id	product	amount	currency	billing_unit	source_url	condition	observed_on
+Q01	P51	GPT-6.1 Terra standard input	1.00	USD	million tokens	https://developers.openai.com/api/docs/models/gpt-6.1-terra	Short-context standard	2026-11-29
+Q02	P51	GPT-6.1 Terra standard output	5.00	USD	million tokens	https://developers.openai.com/api/docs/models/gpt-6.1-terra	Includes billable output	2026-11-29
+Q03	P51	text-embedding-3-small	0.02	USD	million tokens	https://developers.openai.com/api/docs/models/text-embedding-3-small	Public standard	2026-11-29
+Q04	P27	News API Business monthly	449	USD	month	https://newsapi.org/pricing	250000 calls included	2026-11-29
+Q05	P27	Business additional usage	0.0018	USD	call	https://newsapi.org/pricing	Subject to plan eligibility	2026-11-29
+Q06	P27	News API Advanced monthly	1749	USD	month	https://newsapi.org/pricing	2000000 calls included	2026-11-29
+Q07	P27	Advanced additional usage	0.0009	USD	call	https://newsapi.org/pricing	Subject to plan eligibility	2026-11-29
+Q08	P12	Commercial forecast and archive fee	Unknown	USD	month	https://open-meteo.com/en/pricing	Professional or higher for archive; 5M monthly call budget Professional	2026-11-29
+Q09	P30	POI commercial rights and charges	Unknown	USD	month	https://developers.google.com/maps/documentation/places/web-service/policies	Charges depend on licensed provider and SKU mix	2026-11-29
+Q10	P36	Future flight data SLA and volume terms	Unknown	USD	call or event	https://www.flightaware.com/commercial/aeroapi/	Excluded from launch	2026-11-29
+Q11	P08	Map/search retention and display rights	Unknown	USD	month	https://docs.mapbox.com/api/search/geocoding/	Contract and SKU mix unresolved	2026-11-29
+Q12	P41	Transit parking and safe alternative scope	Unknown	USD	month	https://datamall.lta.gov.sg/content/datamall/en/dynamic-data.html	Feed rights and operations not priced	2026-11-29

@@ -1,0 +1,5 @@
+# Ground access and parking
+
+Combine airport/agency guidance and operator links, with OSM context and GTFS static where permitted. GTFS describes scheduled service calendars. GTFS Realtime emits updates/alerts where an agency publishes them. Do not assume that file schema is a license. Verify stop topology, operating date and overnight local times, schedules, accessibility, parking hours, prices, restrictions and route start/end assumptions. Singapore DataMall dynamic feeds require a key and only document selected parking scope. NRT/KIX and Changi have public links. Maldives speedboat/seaplane and French Polynesia air-to-ferry/boat depend on specific operator, conditions and operating hours.
+
+A curated transfer option list with timestamped source links can avoid owning a global route engine. Use approved commercial routing only when contract, geography and quality support it. City parking and airport parking basics can inform launch within approved scope. Live occupancy, advanced routing and other staged parking fields retain their release boundaries. Treat taxi, ride hail, EV, parking and availability fields separately and leave missing facts unknown.

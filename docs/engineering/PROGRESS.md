@@ -1,8 +1,9 @@
 # Engineering progress
 
 - Current phase — Phase 0, Product & Engineering Readiness
-- Current checkpoint — CP-0.3
-- Current checkpoint status — Accepted
+- Current checkpoint — CP-0.4
+- Current checkpoint status — In Progress
+- CP-0.3 status — Accepted
 - CP-0.2 status — Accepted
 - CP-0.1 status — Accepted
 - Lifecycle — Not Started → In Progress → Under Review → Accepted. Blocked is available when progress cannot continue. Only the project owner can accept a checkpoint.
@@ -16,7 +17,7 @@
 - Reviewed commit — bef820bbf3484c90acf260b724600b23cfb2c7e1.
 - Decisions — D20 and D21 approved. D01–D18 and D22 remain open, including D17 for deferred scope.
 - Final owner acceptance and merge authorization — Granted for PR #1 after required verification.
-- Next authorized action — Await the next assignment. Primary fieldwork requires separate owner authorization. CP-0.4 has not started.
+- Next authorized action — Research CP-0.4 under the owner assignment. CP-0.5 and application implementation remain Not Started. Primary fieldwork requires separate owner authorization.
 
 ## CP-0.2 owner acceptance
 
@@ -49,13 +50,17 @@ The [planning cohorts](../research/customer-discovery/LAUNCH_MARKET_RECOMMENDATI
 
 D02 remains open. The [primary research register](../research/customer-discovery/PRIMARY_RESEARCH_FOLLOW_UP.md) preserves the 20–30 interview objective and proposed 50–100 exploratory survey responses. CP-0.9 reviews readiness. Phase 6 requires actual primary evidence, and the owner must review it and explicitly approve any remaining limitations before public V1.0. Customer demand, willingness to pay, product-market fit, differentiation, pricing and feasibility remain unvalidated. Qualified TAM, SAM and SOM remain unknown.
 
+## CP-0.4 provider feasibility
+
+The [research package](../research/data-provider-feasibility/README.md) evaluates candidate data, rights, sampled geographic coverage and operating costs. CP-0.4 is In Progress. Provider-level rights, redistribution, rate limits, freshness and complete cost evidence remain open under D04 and D05. No CP-0.5 or product implementation work has started.
+
 ## Checkpoint inventory
 
-The approved baseline contains 13 engineering phases and 166 checkpoints. Phases 0–6 contain 90 checkpoints; Phases 7–12 contain 76. The [roadmap](ROADMAP.md) contains individual dependencies, acceptance criteria and status. CP-0.1 is Accepted. CP-0.2 is Accepted. CP-0.3 is Accepted. Three checkpoints are Accepted. All checkpoints from CP-0.4 onward are Not Started.
+The approved baseline contains 13 engineering phases and 166 checkpoints. Phases 0–6 contain 90 checkpoints; Phases 7–12 contain 76. The [roadmap](ROADMAP.md) contains individual dependencies, acceptance criteria and status. CP-0.1 is Accepted. CP-0.2 is Accepted. CP-0.3 is Accepted. Three checkpoints are Accepted. CP-0.4 is In Progress. All checkpoints from CP-0.5 onward are Not Started.
 
 | Phase | Count | Status |
 | --- | --- | --- |
-| 0 | 9 | 3 Accepted; 6 Not Started |
+| 0 | 9 | 3 Accepted; 1 In Progress; 5 Not Started |
 | 1 | 11 | Not Started |
 | 2 | 12 | Not Started |
 | 3 | 15 | Not Started |

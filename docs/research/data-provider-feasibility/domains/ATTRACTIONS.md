@@ -1,0 +1,5 @@
+# Attractions and experiences
+
+Use rights-reviewed OSM/Wikidata entities for discovery with official venue and tourism links for hours, closure, accessibility, seasonal availability, prices and booking requirements. Store time windows, local zone, venue scope, field source and checked date separately. Some sites list upcoming or historical closures rather than daily opening status. Distinguish venue-estimated duration from traveler itinerary duration. Handle missing prices and accessibility as unknown.
+
+Google Places and Foursquare can enrich via agreement-specific transient calls. Google place ID exceptions are narrow. Do not use commercial responses to construct a competing database, and check map and attribution rules. Viator and GetYourGuide are conditional partner catalogs; affiliate access provides no assumed general redistribution. Keep images, user reviews and ratings out of canonical storage without separate rights and moderation. Sparse island venue hours/accessibility remain unresolved.

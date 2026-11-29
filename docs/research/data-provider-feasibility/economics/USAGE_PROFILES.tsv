@@ -1,0 +1,5 @@
+profile	usage_multiplier	cache_hit	paid_conversion	monitored_trips_per_mau
+low	.4	.85	.03	.15
+base	1	.70	.07	.30
+high	2	.50	.10	.55
+heavy	5	.20	.05	.90

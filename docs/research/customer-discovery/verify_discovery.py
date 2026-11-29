@@ -164,7 +164,11 @@ def verify(root=ROOT):
     assert "D02 and D03 remain open." in policy and "D01–D18 and D22 remain **Open**." in register
     progress = read(docs / "engineering/PROGRESS.md")
     progress_lines = set(progress.splitlines())
-    status = re.findall(r"^- Current checkpoint status — (.+)$", progress, re.M)
+    if "- Current checkpoint — CP-0.4" in progress_lines:
+        status = re.findall(r"^- CP-0[.]3 status — (.+)$", progress, re.M)
+        assert status == ["Accepted"], "Unauthorized CP-0.3 transition"
+    else:
+        status = re.findall(r"^- Current checkpoint status — (.+)$", progress, re.M)
     assert status in (["Under Review"], ["Accepted"]), "Unauthorized CP-0.3 transition"
     for field in ("CP-0.3 primary interviews — 0.", "CP-0.3 primary survey responses — 0."):
         assert f"- {field}" in progress_lines, "Unverified primary activity or acceptance"

@@ -206,8 +206,14 @@ def check_roadmap():
     current_status = field(progress, "Current checkpoint status")
     discovery_status = "Not Started"
     research_status = current_status
-    if current == "CP-0.3":
-        discovery_status = current_status
+    feasibility_status = "Not Started"
+    if current == "CP-0.4":
+        feasibility_status = current_status
+        assert feasibility_status == "In Progress", "Unauthorized CP-0.4 transition"
+    if current in {"CP-0.3", "CP-0.4"}:
+        discovery_status = field(progress, "CP-0.3 status") if current == "CP-0.4" else current_status
+        if current == "CP-0.4":
+            assert discovery_status == "Accepted", "CP-0.4 requires accepted CP-0.3"
         research_status = field(progress, "CP-0.2 status")
         assert research_status == "Accepted", "CP-0.3 requires accepted CP-0.2"
         assert discovery_status in {"In Progress", "Blocked", "Under Review", "Accepted"}, "Unauthorized CP-0.3 status"
@@ -235,7 +241,7 @@ def check_roadmap():
         assert field(progress, "CP-0.2 pull request") == "[PR #2](https://github.com/riswan-labs/DestinaIQ/pull/2)."
         assert field(progress, "CP-0.2 merge authorization") == "Granted for PR #2 after required verification."
         assert "[D23]" in field(progress, "Launch scope")
-    assert current in {"CP-0.2", "CP-0.3"} and field(progress, "Current phase").startswith("Phase 0,")
+    assert current in {"CP-0.2", "CP-0.3", "CP-0.4"} and field(progress, "Current phase").startswith("Phase 0,")
     assert status == "Accepted", "CP-0.1 requires owner acceptance"
     assert field(progress, "Project-owner acceptance") == "Approved."
     assert field(progress, "Acceptance date") == "2026-11-27."
@@ -255,10 +261,10 @@ def check_roadmap():
         if phase == 0 and research_status == "Accepted":
             phase_status = "2 Accepted; 7 Not Started" if current == "CP-0.2" else f"2 Accepted; 1 {discovery_status}; 6 Not Started"
         if phase == 0 and discovery_status == "Accepted":
-            phase_status = "3 Accepted; 6 Not Started"
+            phase_status = "3 Accepted; 1 In Progress; 5 Not Started" if current == "CP-0.4" else "3 Accepted; 6 Not Started"
         assert counts[str(phase)][1:] == [str(expected), phase_status], f"Progress tracker mismatch in Phase {phase}"
     for key, body in checkpoints.items():
-        expected = {"CP-0.1": status, "CP-0.2": research_status, "CP-0.3": discovery_status}.get(key, "Not Started")
+        expected = {"CP-0.1": status, "CP-0.2": research_status, "CP-0.3": discovery_status, "CP-0.4": feasibility_status}.get(key, "Not Started")
         assert field(body, "Implementation status") == expected + ".", f"Incorrect implementation status for {key}"
     print(f"{len(checkpoints)} unique checkpoints across 13 phases: {', '.join(map(str, CHECKPOINT_COUNTS))}")
     print(f"{sum(CHECKPOINT_COUNTS[:7])} pre-launch phase entries, {sum(CHECKPOINT_COUNTS[7:])} post-launch phase entries")
@@ -281,7 +287,9 @@ def check_traceability(source, launches):
     decision_sections = blocks(decisions, r"^## (D\d{2})$")
     expected_decisions = {"D19", "D20", "D21", "D22", "D23"}
     progress = read("docs/engineering/PROGRESS.md")
-    if field(progress, "Current checkpoint") == "CP-0.3" and field(progress, "Current checkpoint status") in {"Under Review", "Accepted"}:
+    if field(progress, "Current checkpoint") == "CP-0.4" or (
+        field(progress, "Current checkpoint") == "CP-0.3" and field(progress, "Current checkpoint status") in {"Under Review", "Accepted"}
+    ):
         expected_decisions.add("D24")
         policy = decision_sections.get("D24", "")
         assert policy.lstrip().startswith("**Approved by the project owner.**"), "Missing CP-0.3 policy authorization"
