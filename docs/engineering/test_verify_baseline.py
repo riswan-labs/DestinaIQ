@@ -54,6 +54,13 @@ class BaselineVerificationTests(unittest.TestCase):
         self.edit(ROADMAP, "### CP-0.3\n", "### CP-0.2\n")
         self.reject("Duplicate registry headings")
 
+    def test_unauthorized_requirement_acceptance_change(self):
+        file = self.root / REQS
+        text = file.read_text(encoding="utf-8")
+        criterion = next(line for line in text.splitlines() if line.startswith("- Acceptance criterion — "))
+        self.edit(REQS, criterion, "- Acceptance criterion — Reviewed secondary research is sufficient.")
+        self.reject("Authoritative requirement differs for FR-001")
+
     def test_missing_requirement_mapping(self):
         self.edit(
             REQS,
@@ -143,6 +150,14 @@ class BaselineVerificationTests(unittest.TestCase):
         self.assertNotEqual(after, tail)
         file.write_text(head + checkpoint + after, encoding="utf-8")
         self.reject("Incorrect implementation status for CP-0.2")
+
+    def test_cp03_acceptance_requires_owner_approval(self):
+        self.edit(
+            "docs/engineering/PROGRESS.md",
+            "CP-0.3 acceptance — Approved by the project owner under D24.",
+            "CP-0.3 acceptance — Pending owner review.",
+        )
+        self.reject("Missing CP-0.3 owner approval")
 
     def test_cp02_acceptance_requires_owner_approval(self):
         self.edit(
